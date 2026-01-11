@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Networkpcdz | Informatique & Caméras & Réseau</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; background:#f5f5f5; color:#222}
+    header {background:#0f172a; color:#fff; padding:20px}
+    header h1 {margin:0}
+    nav {margin-top:10px}
+    nav button {margin-right:10px; padding:6px 12px; cursor:pointer}
+    section {padding:40px; background:#fff; margin:20px; border-radius:8px}
+    h2 {color:#0f172a}
+    .services, .products {display:grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap:20px}
+    .card {background:#f9fafb; padding:20px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1)}
+    .btn {display:inline-block; margin-top:10px; padding:10px 15px; background:#16a34a; color:#fff; text-decoration:none; border-radius:6px}
+    footer {text-align:center; padding:20px; background:#0f172a; color:#fff}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Networkpcdz</h1>
+  <p id="subtitle">Informatique • Caméras de surveillance • Réseau</p>
+  <nav>
+    <button onclick="setLang('ar')">عربي</button>
+    <button onclick="setLang('fr')">Français</button>
+  </nav>
+</header>
+
+<section>
+  <h2 id="aboutTitle">من نحن</h2>
+  <p id="aboutText">
+    Networkpcdz تقدم حلول متكاملة في الإعلام الآلي، كاميرات المراقبة، والشبكات المعلوماتية للأفراد والشركات.
+  </p>
+</section>
+
+<section>
+  <h2 id="servicesTitle">خدماتنا</h2>
+  <div class="services">
+    <div class="card" id="s1">صيانة وبيع الحواسيب</div>
+    <div class="card" id="s2">تركيب كاميرات المراقبة</div>
+    <div class="card" id="s3">إعداد وتهيئة الشبكات</div>
+  </div>
+</section>
+
+<section>
+  <h2 id="productsTitle">المنتجات</h2>
+  <div class="products">
+    <div class="card">
+      <strong id="p1">كاميرات مراقبة HD / IP</strong>
+      <a class="btn" href="https://wa.me/XXXXXXXXXX">اطلب الآن</a>
+    </div>
+    <div class="card">
+      <strong id="p2">معدات الشبكات (Routeur, Switch)</strong>
+      <a class="btn" href="https://wa.me/XXXXXXXXXX">اطلب الآن</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 id="contactTitle">اتصل بنا</h2>
+  <p id="contactText">📍 المدينة: ستضاف لاحقًا<br>📱 واتساب: ستضاف لاحقًا</p>
+</section>
+
+<footer>
+  © 2026 Networkpcdz - Site provisoire
+</footer>
+
+<script>
+  function setLang(lang){
+    if(lang === 'fr'){
+      document.documentElement.lang = 'fr';
+      subtitle.innerText = 'Informatique • Caméras de surveillance • Réseau';
+      aboutTitle.innerText = 'À propos';
+      aboutText.innerText = 'Networkpcdz propose des solutions complètes en informatique, caméras de surveillance et réseaux informatiques.';
+      servicesTitle.innerText = 'Nos services';
+      s1.innerText = 'Maintenance et vente informatique';
+      s2.innerText = 'Installation caméras de surveillance';
+      s3.innerText = 'Mise en place de réseaux';
+      productsTitle.innerText = 'Produits';
+      p1.innerText = 'Caméras de surveillance HD / IP';
+      p2.innerText = 'Matériel réseau (Routeur, Switch)';
+      contactTitle.innerText = 'Contact';
+      contactText.innerHTML = '📍 Ville : à ajouter<br>📱 WhatsApp : à ajouter';
+    } else {
+      document.documentElement.lang = 'ar';
+      subtitle.innerText = 'Informatique • Caméras de surveillance • Réseau';
+      aboutTitle.innerText = 'من نحن';
+      aboutText.innerText = 'Networkpcdz تقدم حلول متكاملة في الإعلام الآلي، كاميرات المراقبة، والشبكات المعلوماتية.';
+      servicesTitle.innerText = 'خدماتنا';
+      s1.innerText = 'صيانة وبيع الحواسيب';
+      s2.innerText = 'تركيب كاميرات المراقبة';
+      s3.innerText = 'إعداد وتهيئة الشبكات';
+      productsTitle.innerText = 'المنتجات';
+      p1.innerText = 'كاميرات مراقبة HD / IP';
+      p2.innerText = 'معدات الشبكات (Routeur, Switch)';
+      contactTitle.innerText = 'اتصل بنا';
+      contactText.innerHTML = '📍 المدينة: ستضاف لاحقًا<br>📱 واتساب: ستضاف لاحقًا';
+    }
+  }
+</script>
+
+</body>
+</html>
